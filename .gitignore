@@ -1,0 +1,4 @@
+.venv/
+*.zip
+yolo_checkpoint.parquet
+__pycache__/
