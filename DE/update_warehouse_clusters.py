@@ -5,7 +5,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ระบุตำแหน่งไฟล์ฐานข้อมูลตัวจริงในโฟลเดอร์ DE/data_processed
 db_path = PROJECT_ROOT / "DE" / "data_processed" / "traffic_warehouse.duckdb"
-csv_path = PROJECT_ROOT / "DS" / "camera_clusters.csv"
+csv_path = PROJECT_ROOT / "DS" / "data" / "camera_clusters.csv"
 output_parquet = (
     PROJECT_ROOT / "DE" / "data_processed" / "traffic_datamart.parquet"
 )
