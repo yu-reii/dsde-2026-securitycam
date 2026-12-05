@@ -1,0 +1,100 @@
+{
+  "generated": "2026-12-05 14:06",
+  "results": [
+    {
+      "status": "PASS",
+      "check": "No join fan-out",
+      "detail": "fact_traffic=51,131 rows, vw_traffic_final=51,131 rows"
+    },
+    {
+      "status": "PASS",
+      "check": "Unique (camera_id, timestamp)",
+      "detail": "0 duplicated keys"
+    },
+    {
+      "status": "PASS",
+      "check": "Referential integrity fact -> dim_camera",
+      "detail": "0 camera_id values missing from dim_camera"
+    },
+    {
+      "status": "PASS",
+      "check": "congestion_index within 0-100",
+      "detail": "0 rows out of range"
+    },
+    {
+      "status": "PASS",
+      "check": "No negative vehicle counts / PCU",
+      "detail": "0 rows"
+    },
+    {
+      "status": "PASS",
+      "check": "All cameras present in fact",
+      "detail": "100 cameras in fact vs 100 in dim_camera"
+    },
+    {
+      "status": "PASS",
+      "check": "Null rate of rain_mm",
+      "detail": "0.00%"
+    },
+    {
+      "status": "PASS",
+      "check": "Null rate of temperature_c",
+      "detail": "0.00%"
+    },
+    {
+      "status": "PASS",
+      "check": "Null rate of pm2_5",
+      "detail": "0.00%"
+    },
+    {
+      "status": "PASS",
+      "check": "Null rate of district_code",
+      "detail": "0.00%"
+    },
+    {
+      "status": "PASS",
+      "check": "Null rate of road_type",
+      "detail": "2.78%"
+    },
+    {
+      "status": "PASS",
+      "check": "Rows without weather data (rain_category='unknown')",
+      "detail": "0 rows"
+    },
+    {
+      "status": "PASS",
+      "check": "Cameras without a district",
+      "detail": "0 cameras"
+    },
+    {
+      "status": "WARN",
+      "check": "Public holidays inside the data range",
+      "detail": "0 holiday date(s) - dim_holiday carries no signal for this date range"
+    },
+    {
+      "status": "INFO",
+      "check": "Date range",
+      "detail": "2026-08-25 06:00:00 -> 2026-08-31 21:01:19 (7 distinct dates)"
+    },
+    {
+      "status": "INFO",
+      "check": "Valid images per camera",
+      "detail": "min=209, max=611, mean=511"
+    },
+    {
+      "status": "INFO",
+      "check": "District match method (cameras)",
+      "detail": "spatial_nearest=76, text=24"
+    },
+    {
+      "status": "INFO",
+      "check": "Congestion level distribution",
+      "detail": "Free Flow=19,123, Moderate=13,209, Heavy=10,553, Severe=8,246"
+    },
+    {
+      "status": "INFO",
+      "check": "Marts exported",
+      "detail": "mart_camera_hour=10,362 rows, mart_district_hour=2,484 rows"
+    }
+  ]
+}

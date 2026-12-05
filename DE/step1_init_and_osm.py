@@ -3,8 +3,7 @@ import requests
 import pandas as pd
 import numpy as np
 
-CSV_PATH = "cctv_info.csv"
-OUTPUT_PATH = os.path.join("data_processed", "dim_camera.parquet")
+from config import CCTV_INFO_CSV as CSV_PATH, CAMERA_PATH as OUTPUT_PATH
 
 df = pd.read_csv(CSV_PATH)
 noise_patterns = [r"^connect BMAcctv$", r"^17/5000\s*"]
@@ -45,6 +44,10 @@ for url in OVERPASS_URLS:
         break
     except Exception as e:
         print(f"Failed ({e}), trying next mirror...")
+
+# FIX: fail loudly instead of silently writing an all-null road_type/lanes table
+if not elements:
+    raise RuntimeError("All Overpass mirrors failed - no OSM data downloaded. Re-run later.")
 
 ways, signals, stations = [], [], []
 for el in elements:
@@ -95,7 +98,7 @@ for _, row in df.iterrows():
             if near_ways["lanes"].notna().any():
                 max_lanes = float(near_ways["lanes"].max())
 
-    sig_count = int((haversine_m(lat, lon, signals_arr[:, 0], signals_arr[:, 1]) <= 120).sum()) if len(signals_arr) > 0 else 0
+    sig_count = int((haversine_m(lat, lon, signals_arr[:, 0], signals_arr[:, 1]) <= 100).sum()) if len(signals_arr) > 0 else 0
     sta_count = int((haversine_m(lat, lon, stations_arr[:, 0], stations_arr[:, 1]) <= 500).sum()) if len(stations_arr) > 0 else 0
 
     osm_records.append({

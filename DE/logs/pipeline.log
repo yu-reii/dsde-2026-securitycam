@@ -1,0 +1,33 @@
+2026-12-05 13:55:17,632 - INFO - Step 1 (Camera dimension + OSM features): outputs exist, skipping (use --force).
+2026-12-05 13:55:17,633 - INFO - Step 2 (Image cleaning + manifest): outputs exist, skipping (use --force).
+2026-12-05 13:55:17,633 - INFO - Step 3 (Weather + air quality (Open-Meteo)): outputs exist, skipping (use --force).
+2026-12-05 13:55:17,633 - INFO - Step 4 (YOLO vehicle counting (Colab, manual)): output found, nothing to run.
+2026-12-05 13:55:17,633 - INFO - Step 5 (BKK districts scrape + camera mapping): outputs exist, skipping (use --force).
+2026-12-05 13:55:17,634 - INFO - Step 6 (Thai holidays calendar): outputs exist, skipping (use --force).
+2026-12-05 13:55:17,634 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 13:55:17,703 - ERROR - Step 7 FAILED (exit code 2).
+2026-12-05 13:55:17,704 - ERROR - Pipeline stopped at step 7.
+2026-12-05 14:03:54,657 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 14:03:54,741 - ERROR - Step 7 FAILED (exit code 2).
+2026-12-05 14:03:54,741 - ERROR - Pipeline stopped at step 7.
+2026-12-05 14:04:59,391 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 14:04:59,477 - ERROR - Step 7 FAILED (exit code 2).
+2026-12-05 14:04:59,478 - ERROR - Pipeline stopped at step 7.
+2026-12-05 14:05:04,796 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 14:05:04,865 - ERROR - Step 7 FAILED (exit code 2).
+2026-12-05 14:05:04,866 - ERROR - Pipeline stopped at step 7.
+2026-12-05 14:05:13,404 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 14:05:13,477 - ERROR - Step 7 FAILED (exit code 2).
+2026-12-05 14:05:13,477 - ERROR - Pipeline stopped at step 7.
+2026-12-05 14:06:36,965 - INFO - === Step 7: DuckDB warehouse + data mart (step7_build_warehouse.py) ===
+2026-12-05 14:06:39,447 - INFO - Step 7 finished in 2.5s.
+2026-12-05 14:06:39,447 - INFO - === Step 8: Data quality checks + dashboard marts (step8_dq_checks_and_marts.py) ===
+2026-12-05 14:06:40,088 - INFO - Step 8 finished in 0.6s.
+2026-12-05 14:06:40,089 - INFO - Pipeline completed in 3.1s. See C:\Users\ASUS\Documents\dsde\dsde_final_project\dsde-2026-securitycam\DE\data_processed\dq_report.md
+2026-12-05 14:13:53,482 - INFO - === Step 2: Image cleaning + manifest (step2_clean_images.py) ===
+2026-12-05 14:15:23,013 - INFO - Step 2 finished in 89.5s.
+2026-12-05 14:15:23,014 - INFO - Pipeline completed in 89.5s. See C:\Users\ASUS\Documents\dsde\dsde_final_project\dsde-2026-securitycam\DE\data_processed\dq_report.md
+2026-12-05 14:21:46,536 - INFO - === Step 2: Image cleaning + manifest (step2_clean_images.py) ===
+2026-12-05 14:22:13,882 - INFO - === Step 2: Image cleaning + manifest (step2_clean_images.py) ===
+2026-12-05 14:23:20,434 - INFO - Step 2 finished in 66.6s.
+2026-12-05 14:23:20,435 - INFO - Pipeline completed in 66.6s. See C:\Users\ASUS\Documents\dsde\dsde_final_project\dsde-2026-securitycam\DE\data_processed\dq_report.md
